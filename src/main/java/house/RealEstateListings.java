@@ -1,3 +1,5 @@
+package house;
+
 import javafx.application.*;
 import javafx.scene.*;
 import javafx.scene.layout.*;
@@ -70,13 +72,19 @@ public class RealEstateListings extends Application {
     Button find = new Button("Find my dream house!");
     find.setOnAction(e -> {
       GridPane.setColumnSpan(gPane, 6);
-      gPane.add(chosenHomeTF(), 6);
+      gPane.add(chosenHomeTF(), 0, 6, 2, 1);
       find.setDisable(true);
-
     });
 
     Button another = new Button("Not my dream - find me another!");
+    another.setOnAction(e -> {
+
+    });
+
     Button reset = new Button("Reset");
+    reset.setOnAction(e -> {
+      findingScene(stage);
+    });
 
     // Set the scene
     vBox.getChildren().addAll(gPane, new HBox(find, another), reset);
@@ -87,15 +95,19 @@ public class RealEstateListings extends Application {
 
   public HBox chosenHomeTF() {
     HBox hBox = new HBox(10);
-    hBox.getChildren().addAll(new Label("Chosen Home", 0, 6));
+    hBox.getChildren().addAll(new Label("Chosen Home"));
 
     TextField chosen = new TextField();
     chosen.setText(chosingHouse());
     chosen.setEditable(false);
-    hBox.getChildern().addAll(chosen);
+    hBox.getChildren().addAll(chosen);
 
     hBox.setAlignment(Pos.CENTER);
     return hBox;
+  }
+
+  public String chosingHouse() {
+    return "";
   }
 
   public static void main(String[] args) {
