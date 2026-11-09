@@ -14,6 +14,9 @@ import javafx.stage.*;
 import java.util.*;
 
 public class RealEstateListings extends Application {
+  HouseList availableHouses = new HouseList("houses.txt");
+  ArrayList<House> list = new ArrayList<>();
+
   @Override
   public void start(Stage stage) {
     // HBox
@@ -72,7 +75,7 @@ public class RealEstateListings extends Application {
     Button find = new Button("Find my dream house!");
     find.setOnAction(e -> {
       GridPane.setColumnSpan(gPane, 6);
-      gPane.add(chosenHomeTF(), 0, 6, 2, 1);
+      gPane.add(chosenHomeTF(minPrice, maxPrice, minArea, maxArea, minBeds, maxBeds), 0, 6, 2, 1);
       find.setDisable(true);
     });
 
@@ -93,12 +96,12 @@ public class RealEstateListings extends Application {
     stage.show();
   }
 
-  public HBox chosenHomeTF() {
+  public HBox chosenHomeTF(TextField minP, TextField maxP, TextField minA, TextField maxA, TextField minB, TextField maxB) {
     HBox hBox = new HBox(10);
     hBox.getChildren().addAll(new Label("Chosen Home"));
 
     TextField chosen = new TextField();
-    chosen.setText(chosingHouse());
+    chosen.setText(chosingHouse(minP, maxP, minA, maxA, minB, maxB));
     chosen.setEditable(false);
     hBox.getChildren().addAll(chosen);
 
@@ -106,7 +109,19 @@ public class RealEstateListings extends Application {
     return hBox;
   }
 
-  public String chosingHouse() {
+  public String chosingHouse(TextField minPrice, TextField maxPrice, TextField minArea, TextField maxArea, TextField minBeds, TextField maxBeds) {
+    // Get the house from the availableHouses
+    Criteria c = new Criteria(Integer.parseInt(minPrice.getText()), Integer.parseInt(maxPrice.getText()), Integer.parseInt(minArea.getText()), Integer.parseInt(maxArea.getText()), Integer.parseInt(minBeds.getText()), Integer.parseInt(maxBeds.getText()));
+    ArrayList<House> satisfiedList = new ArrayList<>();
+    satisfiedList = availableHouses.getSatisfiedHouses(c);
+    int n = satisfiedList.size();
+
+    // Random chosing
+    for (int k = 0; k < n; k++) {
+      k = (int) (Math.random() * n);
+    }
+
+    // Insert the ouput house into the list
     return "";
   }
 

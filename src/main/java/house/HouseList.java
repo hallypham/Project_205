@@ -83,4 +83,14 @@ public class HouseList {
     return toString;
   }
 
+  public ArrayList<House> getSatisfiedHouses(Criteria c) {
+    ArrayList<House> satisfiedHouses = new ArrayList<>();
+    for (int i = 0; i < houseList.size(); i++) {
+      if (houseList.get(i).satisfies(c)) {
+        satisfiedHouses.add(houseList.get(i));
+      }
+    }
+    return satisfiedHouses;
+  }
+
 }
