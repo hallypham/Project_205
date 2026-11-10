@@ -1,1823 +1,0 @@
-2026-11-10T03:18:07.152Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:18:07.153Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: undefined, input: {
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "precheckCompleted",
-  "status": "succeeded",
-  "phase": "precheck",
-  "details": {
-    "components": [
-      {
-        "name": "jdk",
-        "baseVersion": "21",
-        "targetVersion": "25"
-      }
-    ]
-  }
-}}).
-2026-11-10T03:18:07.153Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:18:07.154Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:18:07.155Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'precheckCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:18:07.155Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:18:07.157Z [INFO] Project java version: 21
-2026-11-10T03:18:07.157Z [INFO] Maven project detected.
-2026-11-10T03:18:07.157Z [INFO] Build tool type: mvn
-2026-11-10T03:18:07.187Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Program Files\\Java\\jdk-21\\bin",
-  "version": "21"
-}
-2026-11-10T03:18:07.190Z [INFO] Build tool: undefined
-2026-11-10T03:18:07.190Z [ERROR] Failed to detect or resolve build tool for the project at c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205.
-2026-11-10T03:18:07.190Z [WARN] [ReportEventTool] Full project info unavailable, attempting lightweight fallback: UserError: Failed to detect or resolve build tool for the project at c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205. Please ensure the build tool Maven is installed and properly configured on the machine.
-2026-11-10T03:18:07.191Z [INFO] Maven project detected.
-2026-11-10T03:18:07.191Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:18:08.990Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:18:08.990Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "planGenerationStarted",
-  "status": "succeeded",
-  "phase": "plan"
-}}).
-2026-11-10T03:18:08.990Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:18:08.991Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:18:08.991Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:18:08.994Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:18:08.994Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "planGenerationStarted",
-  "status": "succeeded",
-  "phase": "plan"
-}}).
-2026-11-10T03:18:08.994Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:18:08.995Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'planGenerationStarted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:18:08.995Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:18:12.695Z [INFO] ---------------------prepare appmod-list-jdks----------------------
-2026-11-10T03:18:12.695Z [INFO] [Tool.prepareInvocation]({name: appmod-list-jdks, input: {
-  "sessionId": "20261110031807"
-}}).
-2026-11-10T03:18:12.696Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:18:12.697Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "List jdks"
-}}).
-2026-11-10T03:18:12.697Z [INFO] ----------------------prepared appmod-list-jdks----------------------
-2026-11-10T03:18:12.705Z [INFO] ----------------------invoke appmod-list-jdks----------------------
-2026-11-10T03:18:12.705Z [INFO] [Tool.invoke]({name: appmod-list-jdks, modelId: undefined, input: {
-  "sessionId": "20261110031807"
-}}).
-2026-11-10T03:18:12.705Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:18:12.718Z [INFO] [Tool.invoke]({result: {
-  "message": "We found following jdks in your system:\n\n1. Java 21.0.8\n   📁 Path: C:\\Program Files\\Java\\jdk-21\\bin\n   🏷️ Source: others\n\nTotal: 1 JDK installation(s) found"
-}}).
-2026-11-10T03:18:12.718Z [INFO] ----------------------invoked appmod-list-jdks----------------------
-2026-11-10T03:18:12.753Z [INFO] ---------------------prepare appmod-list-mavens----------------------
-2026-11-10T03:18:12.753Z [INFO] [Tool.prepareInvocation]({name: appmod-list-mavens, input: {
-  "sessionId": "20261110031807",
-  "includeVersion": true
-}}).
-2026-11-10T03:18:12.754Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:18:12.754Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "List mavens"
-}}).
-2026-11-10T03:18:12.755Z [INFO] ----------------------prepared appmod-list-mavens----------------------
-2026-11-10T03:18:12.765Z [INFO] ----------------------invoke appmod-list-mavens----------------------
-2026-11-10T03:18:12.765Z [INFO] [Tool.invoke]({name: appmod-list-mavens, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "includeVersion": true
-}}).
-2026-11-10T03:18:12.765Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:18:12.767Z [INFO] [Tool.invoke]({result: {
-  "message": "No Maven installations found."
-}}).
-2026-11-10T03:18:12.768Z [INFO] ----------------------invoked appmod-list-mavens----------------------
-2026-11-10T03:19:31.574Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:19:31.574Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "planReviewed",
-  "status": "succeeded",
-  "phase": "plan"
-}}).
-2026-11-10T03:19:31.574Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:19:31.574Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:19:31.575Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:19:31.577Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:19:31.578Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "planReviewed",
-  "status": "succeeded",
-  "phase": "plan"
-}}).
-2026-11-10T03:19:31.579Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:19:31.580Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'planReviewed' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:19:31.580Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:19:32.870Z [INFO] ---------------------prepare appmod-confirm-upgrade-plan----------------------
-2026-11-10T03:19:32.871Z [INFO] [Tool.prepareInvocation]({name: appmod-confirm-upgrade-plan, input: {
-  "sessionId": "20261110031807",
-  "autoExecute": true
-}}).
-2026-11-10T03:19:32.871Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:19:32.871Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Auto-executing [upgrade plan](file:///c:/Users/Owner/Classes/26Fall/CSC205-Java/Project/Project_205/.github/modernize/java-upgrade/20261110031807/plan.md)"
-}}).
-2026-11-10T03:19:32.872Z [INFO] ----------------------prepared appmod-confirm-upgrade-plan----------------------
-2026-11-10T03:19:32.877Z [INFO] ----------------------invoke appmod-confirm-upgrade-plan----------------------
-2026-11-10T03:19:32.877Z [INFO] [Tool.invoke]({name: appmod-confirm-upgrade-plan, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "autoExecute": true
-}}).
-2026-11-10T03:19:32.877Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:19:32.878Z [INFO] Upgrade plan confirmed successfully.
-2026-11-10T03:19:32.878Z [INFO] [Tool.invoke]({result: {
-  "message": "Generated plan is reviewed and confirmed by the user! the upgrade process will start now."
-}}).
-2026-11-10T03:19:32.879Z [INFO] ----------------------invoked appmod-confirm-upgrade-plan----------------------
-2026-11-10T03:19:46.803Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:19:46.804Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "planExecutionStarted",
-  "status": "succeeded",
-  "phase": "execute"
-}}).
-2026-11-10T03:19:46.804Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:19:46.804Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:19:46.805Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:19:46.811Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:19:46.812Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "planExecutionStarted",
-  "status": "succeeded",
-  "phase": "execute"
-}}).
-2026-11-10T03:19:46.812Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:19:46.877Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'planExecutionStarted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:19:46.877Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:19:48.938Z [INFO] ---------------------prepare appmod-install-jdk----------------------
-2026-11-10T03:19:48.938Z [INFO] [Tool.prepareInvocation]({name: appmod-install-jdk, input: {
-  "sessionId": "20261110031807",
-  "version": "25"
-}}).
-2026-11-10T03:19:48.938Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:19:49.689Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Download and install JDK"
-}}).
-2026-11-10T03:19:49.689Z [INFO] ----------------------prepared appmod-install-jdk----------------------
-2026-11-10T03:19:49.694Z [INFO] ----------------------invoke appmod-install-jdk----------------------
-2026-11-10T03:19:49.695Z [INFO] [Tool.invoke]({name: appmod-install-jdk, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "version": "25"
-}}).
-2026-11-10T03:19:49.695Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:20:17.894Z [INFO] [Tool.invoke]({result: {
-  "result": {
-    "name": "java",
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "version": "25.0.2"
-  },
-  "message": "JDK 25 is installed at C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "telemetry": {
-    "tool": "JDK",
-    "version": "25"
-  }
-}}).
-2026-11-10T03:20:17.895Z [INFO] ----------------------invoked appmod-install-jdk----------------------
-2026-11-10T03:20:18.132Z [INFO] ---------------------prepare appmod-install-maven----------------------
-2026-11-10T03:20:18.132Z [INFO] [Tool.prepareInvocation]({name: appmod-install-maven, input: {
-  "sessionId": "20261110031807",
-  "version": "3.9.15"
-}}).
-2026-11-10T03:20:18.132Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:20:18.706Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Download and install Maven"
-}}).
-2026-11-10T03:20:18.706Z [INFO] ----------------------prepared appmod-install-maven----------------------
-2026-11-10T03:20:18.715Z [INFO] ----------------------invoke appmod-install-maven----------------------
-2026-11-10T03:20:18.715Z [INFO] [Tool.invoke]({name: appmod-install-maven, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "version": "3.9.15"
-}}).
-2026-11-10T03:20:18.716Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:20:20.917Z [INFO] [Tool.invoke]({result: {
-  "result": {
-    "name": "mvn",
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "version": "3.9.15"
-  },
-  "message": "Maven 3.9.15 is installed at C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "telemetry": {
-    "tool": "Maven",
-    "version": "3.9.15"
-  }
-}}).
-2026-11-10T03:20:20.917Z [INFO] ----------------------invoked appmod-install-maven----------------------
-2026-11-10T03:20:25.034Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:20:25.035Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "environmentSetup",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "jdkPath": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "buildToolPath": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin\\mvn.cmd"
-  }
-}}).
-2026-11-10T03:20:25.035Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:20:25.035Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:20:25.036Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:20:25.039Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:20:25.039Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "environmentSetup",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "jdkPath": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "buildToolPath": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin\\mvn.cmd"
-  }
-}}).
-2026-11-10T03:20:25.040Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:20:25.040Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:20:25.040Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'environmentSetup' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:20:25.041Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:20:25.042Z [INFO] Project java version: 21
-2026-11-10T03:20:25.042Z [INFO] Maven project detected.
-2026-11-10T03:20:25.042Z [INFO] Build tool type: mvn
-2026-11-10T03:20:25.043Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "21"
-}
-2026-11-10T03:20:25.043Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin\\mvn.cmd\\bin",
-  "version": ""
-}
-2026-11-10T03:20:25.043Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin\\mvn.cmd\\bin",
-    "name": "mvn",
-    "version": ""
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "21"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:20:26.342Z [INFO] ---------------------prepare appmod-list-jdks----------------------
-2026-11-10T03:20:26.343Z [INFO] [Tool.prepareInvocation]({name: appmod-list-jdks, input: {
-  "sessionId": "20261110031807",
-  "version": "25"
-}}).
-2026-11-10T03:20:26.343Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:20:26.343Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "List jdks"
-}}).
-2026-11-10T03:20:26.343Z [INFO] ----------------------prepared appmod-list-jdks----------------------
-2026-11-10T03:20:26.349Z [INFO] ----------------------invoke appmod-list-jdks----------------------
-2026-11-10T03:20:26.350Z [INFO] [Tool.invoke]({name: appmod-list-jdks, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "version": "25"
-}}).
-2026-11-10T03:20:26.350Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:20:26.381Z [INFO] [Tool.invoke]({result: {
-  "message": "We found following jdks in your system:\n\n1. Java 25.0.2\n   📁 Path: C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin\n   🏷️ Source: install\n\nTotal: 1 JDK installation(s) found"
-}}).
-2026-11-10T03:20:26.381Z [INFO] ----------------------invoked appmod-list-jdks----------------------
-2026-11-10T03:20:26.394Z [INFO] ---------------------prepare appmod-list-mavens----------------------
-2026-11-10T03:20:26.394Z [INFO] [Tool.prepareInvocation]({name: appmod-list-mavens, input: {
-  "sessionId": "20261110031807",
-  "additionalSearchPaths": [
-    "C:\\Users\\Owner\\.maven\\maven-3.9.15"
-  ],
-  "includeVersion": true
-}}).
-2026-11-10T03:20:26.394Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:20:26.395Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "List mavens"
-}}).
-2026-11-10T03:20:26.395Z [INFO] ----------------------prepared appmod-list-mavens----------------------
-2026-11-10T03:20:26.397Z [INFO] ----------------------invoke appmod-list-mavens----------------------
-2026-11-10T03:20:26.397Z [INFO] [Tool.invoke]({name: appmod-list-mavens, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "additionalSearchPaths": [
-    "C:\\Users\\Owner\\.maven\\maven-3.9.15"
-  ],
-  "includeVersion": true
-}}).
-2026-11-10T03:20:26.398Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:20:26.801Z [INFO] [Tool.invoke]({result: {
-  "message": "We found following maven installations in your system:\n\n1. Maven 3.9.15\n   📁 Path: C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin\n   🏷️ Source: install\n\nTotal: 1 Maven installation(s) found"
-}}).
-2026-11-10T03:20:26.801Z [INFO] ----------------------invoked appmod-list-mavens----------------------
-2026-11-10T03:20:48.630Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:20:48.630Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 21 baseline compile and test-compile completed successfully."
-}}).
-2026-11-10T03:20:48.630Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:20:48.631Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:20:48.631Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:20:48.634Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:20:48.635Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 21 baseline compile and test-compile completed successfully."
-}}).
-2026-11-10T03:20:48.635Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:20:48.635Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:20:48.636Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'buildCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:20:48.636Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:20:48.637Z [INFO] Project java version: 21
-2026-11-10T03:20:48.637Z [INFO] Maven project detected.
-2026-11-10T03:20:48.637Z [INFO] Build tool type: mvn
-2026-11-10T03:20:48.696Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Program Files\\Java\\jdk-21\\bin",
-  "version": "21"
-}
-2026-11-10T03:20:48.702Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:20:48.703Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Program Files\\Java\\jdk-21\\bin",
-    "name": "java",
-    "version": "21"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:20:48.703Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:20:48.703Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:20:48.704Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-4ba2a242-7828-4cb0-aa90-84be7757f08f.log
-[INFO] Scanning for projects...
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-metadata.xml
-Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/maven-metadata.xml
-Progress (1): 3.6 kBProgress (2): 3.6 kB | 3.8 kBProgress (2): 3.6 kB | 9.7 kBProgress (2): 3.6 kB | 10 kB Progress (2): 9.3 kB | 10 kBProgress (2): 15 kB | 10 kB Progress (2): 19 kB | 10 kBProgress (2): 20 kB | 10 kB                           Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-metadata.xml (10 kB at 37 kB/s)
-Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/maven-metadata.xml (20 kB at 72 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/maven-metadata.xml
-Progress (1): 838 B                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/maven-metadata.xml (838 B at 20 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.5.2/maven-help-plugin-3.5.2.pom
-Progress (1): 776 BProgress (1): 834 BProgress (1): 2.1 kBProgress (1): 5.2 kBProgress (1): 8.4 kBProgress (1): 10 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.5.2/maven-help-plugin-3.5.2.pom (10 kB at 260 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/49/maven-plugins-49.pom
-Progress (1): 772 BProgress (1): 830 BProgress (1): 2.4 kBProgress (1): 5.1 kBProgress (1): 7.2 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/49/maven-plugins-49.pom (7.2 kB at 185 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/49/maven-parent-49.pom
-Progress (1): 716 BProgress (1): 758 BProgress (1): 2.0 kBProgress (1): 5.7 kBProgress (1): 8.5 kBProgress (1): 13 kB Progress (1): 18 kBProgress (1): 21 kBProgress (1): 25 kBProgress (1): 27 kBProgress (1): 28 kBProgress (1): 33 kBProgress (1): 36 kBProgress (1): 38 kBProgress (1): 40 kBProgress (1): 44 kBProgress (1): 46 kBProgress (1): 50 kBProgress (1): 51 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/49/maven-parent-49.pom (51 kB at 1.1 MB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/39/apache-39.pom
-Progress (1): 733 BProgress (1): 774 BProgress (1): 2.1 kBProgress (1): 4.0 kBProgress (1): 5.2 kBProgress (1): 8.6 kBProgress (1): 14 kB Progress (1): 17 kBProgress (1): 20 kBProgress (1): 23 kBProgress (1): 25 kBProgress (1): 27 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/39/apache-39.pom (27 kB at 615 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.4/junit-bom-5.14.4.pom
-Progress (1): 908 BProgress (1): 978 BProgress (1): 4.8 kBProgress (1): 5.7 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.4/junit-bom-5.14.4.pom (5.7 kB at 142 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.5.2/maven-help-plugin-3.5.2.jar
-Progress (1): 0.5/72 kBProgress (1): 1.9/72 kBProgress (1): 3.3/72 kBProgress (1): 4.7/72 kBProgress (1): 6.0/72 kBProgress (1): 7.4/72 kBProgress (1): 8.8/72 kBProgress (1): 10/72 kB Progress (1): 11/72 kBProgress (1): 13/72 kBProgress (1): 14/72 kBProgress (1): 18/72 kBProgress (1): 23/72 kBProgress (1): 27/72 kBProgress (1): 28/72 kBProgress (1): 32/72 kBProgress (1): 36/72 kBProgress (1): 40/72 kBProgress (1): 45/72 kBProgress (1): 49/72 kBProgress (1): 53/72 kBProgress (1): 57/72 kBProgress (1): 62/72 kBProgress (1): 66/72 kBProgress (1): 70/72 kBProgress (1): 72 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.5.2/maven-help-plugin-3.5.2.jar (72 kB at 1.4 MB/s)
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.15.2/maven-plugin-tools-generators-3.15.2.pom
-Progress (1): 842 BProgress (1): 3.5 kBProgress (1): 3.8 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.15.2/maven-plugin-tools-generators-3.15.2.pom (3.8 kB at 96 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools/3.15.2/maven-plugin-tools-3.15.2.pom
-Progress (1): 792 BProgress (1): 2.3 kBProgress (1): 4.0 kBProgress (1): 9.0 kBProgress (1): 13 kB Progress (1): 16 kBProgress (1): 18 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools/3.15.2/maven-plugin-tools-3.15.2.pom (18 kB at 453 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.0/junit-bom-5.14.0.pom
-Progress (1): 908 BProgress (1): 4.1 kBProgress (1): 5.7 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.0/junit-bom-5.14.0.pom (5.7 kB at 149 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.19.1/jsoup-1.19.1.pom
-Progress (1): 775 BProgress (1): 2.3 kBProgress (1): 4.4 kBProgress (1): 7.5 kBProgress (1): 11 kB Progress (1): 12 kBProgress (1): 14 kBProgress (1): 18 kBProgress (1): 21 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.19.1/jsoup-1.19.1.pom (21 kB at 500 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/4.0.0/maven-reporting-api-4.0.0.pom
-Progress (1): 791 BProgress (1): 2.4 kBProgress (1): 2.8 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/4.0.0/maven-reporting-api-4.0.0.pom (2.8 kB at 68 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.5.1/plexus-interactivity-api-1.5.1.pom
-Progress (1): 1.6 kBProgress (1): 1.7 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.5.1/plexus-interactivity-api-1.5.1.pom (1.7 kB at 44 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity/1.5.1/plexus-interactivity-1.5.1.pom
-Progress (1): 1.3 kBProgress (1): 1.7 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity/1.5.1/plexus-interactivity-1.5.1.pom (1.7 kB at 40 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.pom
-Progress (1): 1.0 kBProgress (1): 3.0 kBProgress (1): 6.8 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.pom (6.8 kB at 162 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.pom
-Progress (1): 956 BProgress (1): 2.2 kBProgress (1): 3.2 kBProgress (1): 4.6 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.pom (4.6 kB at 124 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.21/xstream-1.4.21.pom
-Progress (1): 850 BProgress (1): 4.2 kBProgress (1): 7.2 kBProgress (1): 9.9 kBProgress (1): 14 kB Progress (1): 22 kBProgress (1): 24 kBProgress (1): 24 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.21/xstream-1.4.21.pom (24 kB at 597 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream-parent/1.4.21/xstream-parent-1.4.21.pom
-Progress (1): 799 BProgress (1): 3.1 kBProgress (1): 5.8 kBProgress (1): 10 kB Progress (1): 14 kBProgress (1): 19 kBProgress (1): 23 kBProgress (1): 27 kBProgress (1): 32 kBProgress (1): 37 kBProgress (1): 40 kBProgress (1): 43 kBProgress (1): 44 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream-parent/1.4.21/xstream-parent-1.4.21.pom (44 kB at 1.0 MB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.pom
-Progress (1): 817 BProgress (1): 2.9 kBProgress (1): 6.3 kBProgress (1): 10 kB Progress (1): 15 kBProgress (1): 19 kBProgress (1): 23 kBProgress (1): 24 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.pom (24 kB at 582 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.pom
-Progress (1): 386 B                   Downloaded from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.pom (386 B at 11 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.15.2/maven-plugin-tools-generators-3.15.2.jar
-Progress (1): 7.4/42 kBProgress (1): 7.7/42 kBProgress (1): 24/42 kB Progress (1): 40/42 kBProgress (1): 42 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.15.2/maven-plugin-tools-generators-3.15.2.jar (42 kB at 1.1 MB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.19.1/jsoup-1.19.1.jar
-Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/4.0.0/maven-reporting-api-4.0.0.jar
-Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.5.1/plexus-interactivity-api-1.5.1.jar
-Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.jar
-Downloading from central: https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.jar
-Progress (1): 7.7/9.8 kBProgress (1): 9.8 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/4.0.0/maven-reporting-api-4.0.0.jar (9.8 kB at 244 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.21/xstream-1.4.21.jar
-Progress (1): 0.9/473 kBProgress (1): 2.3/473 kBProgress (1): 3.6/473 kBProgress (1): 5.0/473 kBProgress (1): 6.4/473 kBProgress (1): 7.7/473 kBProgress (1): 9.1/473 kBProgress (1): 10/473 kB Progress (1): 12/473 kBProgress (1): 13/473 kBProgress (1): 15/473 kBProgress (1): 16/473 kBProgress (1): 17/473 kBProgress (1): 19/473 kBProgress (1): 20/473 kBProgress (1): 21/473 kBProgress (1): 23/473 kBProgress (1): 24/473 kBProgress (1): 25/473 kBProgress (1): 27/473 kBProgress (1): 28/473 kBProgress (1): 30/473 kBProgress (1): 31/473 kBProgress (1): 32/473 kBProgress (1): 34/473 kBProgress (1): 35/473 kBProgress (1): 36/473 kBProgress (1): 38/473 kBProgress (1): 39/473 kBProgress (1): 41/473 kBProgress (1): 42/473 kBProgress (1): 43/473 kBProgress (1): 45/473 kBProgress (1): 46/473 kBProgress (1): 47/473 kBProgress (1): 49/473 kBProgress (1): 50/473 kBProgress (1): 51/473 kBProgress (1): 56/473 kBProgress (1): 57/473 kBProgress (1): 61/473 kBProgress (2): 61/473 kB | 0.9/328 kBProgress (2): 61/473 kB | 2.3/328 kBProgress (2): 61/473 kB | 3.6/328 kBProgress (2): 61/473 kB | 5.0/328 kBProgress (2): 61/473 kB | 6.4/328 kBProgress (2): 61/473 kB | 7.7/328 kBProgress (2): 61/473 kB | 9.1/328 kBProgress (2): 61/473 kB | 10/328 kB Progress (2): 61/473 kB | 12/328 kBProgress (2): 61/473 kB | 13/328 kBProgress (2): 61/473 kB | 15/328 kBProgress (2): 61/473 kB | 16/328 kBProgress (2): 61/473 kB | 17/328 kBProgress (2): 61/473 kB | 19/328 kBProgress (2): 61/473 kB | 20/328 kBProgress (2): 61/473 kB | 21/328 kBProgress (2): 61/473 kB | 23/328 kBProgress (2): 61/473 kB | 24/328 kBProgress (2): 61/473 kB | 25/328 kBProgress (2): 61/473 kB | 27/328 kBProgress (2): 61/473 kB | 28/328 kBProgress (2): 61/473 kB | 30/328 kBProgress (2): 61/473 kB | 31/328 kBProgress (2): 61/473 kB | 32/328 kBProgress (2): 61/473 kB | 34/328 kBProgress (2): 61/473 kB | 35/328 kBProgress (2): 61/473 kB | 36/328 kBProgress (2): 61/473 kB | 38/328 kBProgress (2): 61/473 kB | 39/328 kBProgress (2): 61/473 kB | 41/328 kBProgress (2): 61/473 kB | 42/328 kBProgress (2): 61/473 kB | 43/328 kBProgress (2): 61/473 kB | 45/328 kBProgress (2): 61/473 kB | 46/328 kBProgress (2): 61/473 kB | 47/328 kBProgress (2): 61/473 kB | 48/328 kBProgress (2): 61/473 kB | 50/328 kBProgress (2): 61/473 kB | 51/328 kBProgress (2): 61/473 kB | 52/328 kBProgress (3): 61/473 kB | 52/328 kB | 7.7/647 kBProgress (3): 61/473 kB | 52/328 kB | 11/647 kB Progress (3): 65/473 kB | 52/328 kB | 11/647 kBProgress (3): 65/473 kB | 54/328 kB | 11/647 kBProgress (3): 65/473 kB | 55/328 kB | 11/647 kBProgress (3): 65/473 kB | 55/328 kB | 28/647 kBProgress (3): 65/473 kB | 59/328 kB | 28/647 kBProgress (3): 65/473 kB | 59/328 kB | 44/647 kBProgress (3): 65/473 kB | 59/328 kB | 61/647 kBProgress (4): 65/473 kB | 59/328 kB | 61/647 kB | 0.9/193 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 0.9/193 kB | 0.9/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 2.3/193 kB | 0.9/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 2.3/193 kB | 2.3/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 3.6/193 kB | 2.3/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 3.6/193 kB | 3.6/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 3.6/193 kB | 5.0/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 5.0/193 kB | 5.0/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 6.4/193 kB | 5.0/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 7.7/193 kB | 5.0/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 9.1/193 kB | 5.0/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 9.1/193 kB | 6.4/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 10/193 kB | 6.4/10 kB Progress (5): 65/473 kB | 59/328 kB | 61/647 kB | 11/193 kB | 6.4/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 13/193 kB | 6.4/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 13/193 kB | 7.7/10 kBProgress (5): 65/473 kB | 59/328 kB | 61/647 kB | 14/193 kB | 7.7/10 kBProgress (5): 70/473 kB | 59/328 kB | 61/647 kB | 14/193 kB | 7.7/10 kBProgress (5): 70/473 kB | 59/328 kB | 61/647 kB | 15/193 kB | 7.7/10 kBProgress (5): 70/473 kB | 59/328 kB | 61/647 kB | 15/193 kB | 9.1/10 kBProgress (5): 70/473 kB | 59/328 kB | 61/647 kB | 15/193 kB | 10 kB    Progress (5): 70/473 kB | 59/328 kB | 77/647 kB | 15/193 kB | 10 kBProgress (5): 74/473 kB | 59/328 kB | 77/647 kB | 15/193 kB | 10 kBProgress (5): 74/473 kB | 59/328 kB | 77/647 kB | 17/193 kB | 10 kBProgress (5): 78/473 kB | 59/328 kB | 77/647 kB | 17/193 kB | 10 kBProgress (5): 78/473 kB | 59/328 kB | 77/647 kB | 18/193 kB | 10 kBProgress (5): 78/473 kB | 59/328 kB | 77/647 kB | 20/193 kB | 10 kBProgress (5): 78/473 kB | 59/328 kB | 77/647 kB | 21/193 kB | 10 kBProgress (5): 78/473 kB | 59/328 kB | 77/647 kB | 22/193 kB | 10 kBProgress (5): 78/473 kB | 59/328 kB | 77/647 kB | 24/193 kB | 10 kBProgress (5): 78/473 kB | 59/328 kB | 77/647 kB | 25/193 kB | 10 kBProgress (5): 82/473 kB | 59/328 kB | 77/647 kB | 25/193 kB | 10 kBProgress (5): 82/473 kB | 59/328 kB | 93/647 kB | 25/193 kB | 10 kBProgress (5): 82/473 kB | 59/328 kB | 93/647 kB | 26/193 kB | 10 kBProgress (5): 86/473 kB | 59/328 kB | 93/647 kB | 26/193 kB | 10 kBProgress (5): 86/473 kB | 59/328 kB | 93/647 kB | 28/193 kB | 10 kBProgress (5): 91/473 kB | 59/328 kB | 93/647 kB | 28/193 kB | 10 kBProgress (5): 91/473 kB | 59/328 kB | 93/647 kB | 29/193 kB | 10 kBProgress (5): 95/473 kB | 59/328 kB | 93/647 kB | 29/193 kB | 10 kBProgress (5): 95/473 kB | 59/328 kB | 93/647 kB | 31/193 kB | 10 kBProgress (5): 95/473 kB | 59/328 kB | 93/647 kB | 32/193 kB | 10 kBProgress (5): 95/473 kB | 59/328 kB | 93/647 kB | 33/193 kB | 10 kBProgress (5): 95/473 kB | 59/328 kB | 93/647 kB | 35/193 kB | 10 kBProgress (5): 99/473 kB | 59/328 kB | 93/647 kB | 35/193 kB | 10 kBProgress (5): 99/473 kB | 59/328 kB | 93/647 kB | 36/193 kB | 10 kBProgress (5): 99/473 kB | 59/328 kB | 93/647 kB | 37/193 kB | 10 kBProgress (5): 103/473 kB | 59/328 kB | 93/647 kB | 37/193 kB | 10 kBProgress (5): 103/473 kB | 59/328 kB | 110/647 kB | 37/193 kB | 10 kBProgress (5): 103/473 kB | 59/328 kB | 110/647 kB | 39/193 kB | 10 kBProgress (5): 108/473 kB | 59/328 kB | 110/647 kB | 39/193 kB | 10 kBProgress (5): 108/473 kB | 59/328 kB | 110/647 kB | 40/193 kB | 10 kBProgress (5): 108/473 kB | 59/328 kB | 110/647 kB | 41/193 kB | 10 kBProgress (5): 112/473 kB | 59/328 kB | 110/647 kB | 41/193 kB | 10 kBProgress (5): 112/473 kB | 59/328 kB | 110/647 kB | 43/193 kB | 10 kBProgress (5): 112/473 kB | 59/328 kB | 126/647 kB | 43/193 kB | 10 kB                                                                     Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.5.1/plexus-interactivity-api-1.5.1.jar (10 kB at 120 kB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.jar
-Progress (4): 112/473 kB | 59/328 kB | 126/647 kB | 44/193 kBProgress (4): 112/473 kB | 59/328 kB | 126/647 kB | 46/193 kBProgress (4): 112/473 kB | 59/328 kB | 126/647 kB | 47/193 kBProgress (4): 112/473 kB | 59/328 kB | 126/647 kB | 48/193 kBProgress (4): 112/473 kB | 59/328 kB | 126/647 kB | 50/193 kBProgress (4): 112/473 kB | 59/328 kB | 126/647 kB | 51/193 kBProgress (4): 112/473 kB | 59/328 kB | 126/647 kB | 52/193 kBProgress (4): 112/473 kB | 59/328 kB | 126/647 kB | 54/193 kBProgress (4): 112/473 kB | 59/328 kB | 126/647 kB | 55/193 kBProgress (4): 112/473 kB | 59/328 kB | 126/647 kB | 59/193 kBProgress (4): 112/473 kB | 59/328 kB | 126/647 kB | 61/193 kBProgress (4): 116/473 kB | 59/328 kB | 126/647 kB | 61/193 kBProgress (4): 116/473 kB | 64/328 kB | 126/647 kB | 61/193 kBProgress (4): 116/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 120/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 122/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 127/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 131/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 135/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 139/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 144/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 148/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 152/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 156/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 160/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 165/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 169/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 173/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 177/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 182/473 kB | 68/328 kB | 126/647 kB | 61/193 kBProgress (4): 182/473 kB | 72/328 kB | 126/647 kB | 61/193 kBProgress (4): 186/473 kB | 72/328 kB | 126/647 kB | 61/193 kBProgress (4): 188/473 kB | 72/328 kB | 126/647 kB | 61/193 kBProgress (4): 188/473 kB | 76/328 kB | 126/647 kB | 61/193 kBProgress (4): 188/473 kB | 76/328 kB | 142/647 kB | 61/193 kBProgress (4): 192/473 kB | 76/328 kB | 142/647 kB | 61/193 kBProgress (4): 192/473 kB | 81/328 kB | 142/647 kB | 61/193 kBProgress (4): 196/473 kB | 81/328 kB | 142/647 kB | 61/193 kBProgress (4): 196/473 kB | 85/328 kB | 142/647 kB | 61/193 kBProgress (4): 196/473 kB | 89/328 kB | 142/647 kB | 61/193 kBProgress (4): 196/473 kB | 93/328 kB | 142/647 kB | 61/193 kBProgress (4): 196/473 kB | 97/328 kB | 142/647 kB | 61/193 kBProgress (4): 196/473 kB | 97/328 kB | 159/647 kB | 61/193 kBProgress (4): 196/473 kB | 102/328 kB | 159/647 kB | 61/193 kBProgress (4): 196/473 kB | 106/328 kB | 159/647 kB | 61/193 kBProgress (4): 196/473 kB | 106/328 kB | 175/647 kB | 61/193 kBProgress (4): 196/473 kB | 110/328 kB | 175/647 kB | 61/193 kBProgress (4): 196/473 kB | 114/328 kB | 175/647 kB | 61/193 kBProgress (4): 196/473 kB | 119/328 kB | 175/647 kB | 61/193 kBProgress (4): 196/473 kB | 122/328 kB | 175/647 kB | 61/193 kBProgress (4): 196/473 kB | 127/328 kB | 175/647 kB | 61/193 kBProgress (4): 196/473 kB | 127/328 kB | 175/647 kB | 65/193 kBProgress (4): 201/473 kB | 127/328 kB | 175/647 kB | 65/193 kBProgress (4): 201/473 kB | 127/328 kB | 192/647 kB | 65/193 kBProgress (4): 205/473 kB | 127/328 kB | 192/647 kB | 65/193 kBProgress (4): 205/473 kB | 127/328 kB | 192/647 kB | 69/193 kBProgress (4): 205/473 kB | 127/328 kB | 200/647 kB | 69/193 kBProgress (4): 209/473 kB | 127/328 kB | 200/647 kB | 69/193 kBProgress (4): 209/473 kB | 127/328 kB | 200/647 kB | 73/193 kBProgress (4): 209/473 kB | 127/328 kB | 200/647 kB | 77/193 kBProgress (4): 209/473 kB | 127/328 kB | 200/647 kB | 82/193 kBProgress (4): 209/473 kB | 127/328 kB | 200/647 kB | 86/193 kBProgress (4): 209/473 kB | 127/328 kB | 200/647 kB | 90/193 kBProgress (4): 213/473 kB | 127/328 kB | 200/647 kB | 90/193 kBProgress (4): 213/473 kB | 127/328 kB | 200/647 kB | 94/193 kBProgress (4): 213/473 kB | 127/328 kB | 216/647 kB | 94/193 kBProgress (4): 213/473 kB | 127/328 kB | 216/647 kB | 99/193 kBProgress (4): 213/473 kB | 127/328 kB | 216/647 kB | 103/193 kBProgress (4): 213/473 kB | 127/328 kB | 233/647 kB | 103/193 kBProgress (4): 213/473 kB | 127/328 kB | 233/647 kB | 107/193 kBProgress (4): 213/473 kB | 127/328 kB | 233/647 kB | 111/193 kBProgress (4): 213/473 kB | 127/328 kB | 233/647 kB | 115/193 kBProgress (4): 230/473 kB | 127/328 kB | 233/647 kB | 115/193 kBProgress (4): 230/473 kB | 127/328 kB | 233/647 kB | 120/193 kBProgress (4): 230/473 kB | 127/328 kB | 249/647 kB | 120/193 kBProgress (4): 246/473 kB | 127/328 kB | 249/647 kB | 120/193 kBProgress (4): 246/473 kB | 127/328 kB | 249/647 kB | 124/193 kBProgress (4): 246/473 kB | 127/328 kB | 249/647 kB | 126/193 kBProgress (4): 246/473 kB | 131/328 kB | 249/647 kB | 126/193 kBProgress (4): 262/473 kB | 131/328 kB | 249/647 kB | 126/193 kBProgress (4): 262/473 kB | 131/328 kB | 265/647 kB | 126/193 kBProgress (4): 262/473 kB | 131/328 kB | 282/647 kB | 126/193 kBProgress (4): 279/473 kB | 131/328 kB | 282/647 kB | 126/193 kBProgress (4): 279/473 kB | 131/328 kB | 298/647 kB | 126/193 kBProgress (4): 279/473 kB | 131/328 kB | 314/647 kB | 126/193 kBProgress (4): 279/473 kB | 135/328 kB | 314/647 kB | 126/193 kBProgress (4): 295/473 kB | 135/328 kB | 314/647 kB | 126/193 kBProgress (4): 312/473 kB | 135/328 kB | 314/647 kB | 126/193 kBProgress (4): 319/473 kB | 135/328 kB | 314/647 kB | 126/193 kBProgress (4): 319/473 kB | 139/328 kB | 314/647 kB | 126/193 kBProgress (4): 319/473 kB | 139/328 kB | 331/647 kB | 126/193 kBProgress (4): 319/473 kB | 144/328 kB | 331/647 kB | 126/193 kBProgress (4): 319/473 kB | 148/328 kB | 331/647 kB | 126/193 kBProgress (4): 319/473 kB | 148/328 kB | 347/647 kB | 126/193 kBProgress (4): 319/473 kB | 152/328 kB | 347/647 kB | 126/193 kBProgress (4): 335/473 kB | 152/328 kB | 347/647 kB | 126/193 kBProgress (4): 335/473 kB | 156/328 kB | 347/647 kB | 126/193 kBProgress (4): 335/473 kB | 160/328 kB | 347/647 kB | 126/193 kBProgress (4): 335/473 kB | 165/328 kB | 347/647 kB | 126/193 kBProgress (4): 352/473 kB | 165/328 kB | 347/647 kB | 126/193 kBProgress (4): 352/473 kB | 169/328 kB | 347/647 kB | 126/193 kBProgress (4): 352/473 kB | 173/328 kB | 347/647 kB | 126/193 kBProgress (4): 352/473 kB | 177/328 kB | 347/647 kB | 126/193 kBProgress (4): 352/473 kB | 182/328 kB | 347/647 kB | 126/193 kBProgress (4): 352/473 kB | 182/328 kB | 364/647 kB | 126/193 kBProgress (4): 368/473 kB | 182/328 kB | 364/647 kB | 126/193 kBProgress (4): 368/473 kB | 186/328 kB | 364/647 kB | 126/193 kBProgress (4): 368/473 kB | 188/328 kB | 364/647 kB | 126/193 kBProgress (4): 368/473 kB | 188/328 kB | 380/647 kB | 126/193 kBProgress (4): 368/473 kB | 192/328 kB | 380/647 kB | 126/193 kBProgress (4): 385/473 kB | 192/328 kB | 380/647 kB | 126/193 kBProgress (4): 385/473 kB | 196/328 kB | 380/647 kB | 126/193 kBProgress (4): 385/473 kB | 196/328 kB | 396/647 kB | 126/193 kBProgress (4): 385/473 kB | 201/328 kB | 396/647 kB | 126/193 kBProgress (4): 385/473 kB | 205/328 kB | 396/647 kB | 126/193 kBProgress (4): 385/473 kB | 209/328 kB | 396/647 kB | 126/193 kBProgress (4): 385/473 kB | 213/328 kB | 396/647 kB | 126/193 kBProgress (4): 385/473 kB | 218/328 kB | 396/647 kB | 126/193 kBProgress (4): 401/473 kB | 218/328 kB | 396/647 kB | 126/193 kBProgress (4): 401/473 kB | 218/328 kB | 413/647 kB | 126/193 kBProgress (4): 401/473 kB | 222/328 kB | 413/647 kB | 126/193 kBProgress (4): 417/473 kB | 222/328 kB | 413/647 kB | 126/193 kBProgress (4): 417/473 kB | 222/328 kB | 429/647 kB | 126/193 kBProgress (4): 434/473 kB | 222/328 kB | 429/647 kB | 126/193 kBProgress (4): 450/473 kB | 222/328 kB | 429/647 kB | 126/193 kBProgress (4): 450/473 kB | 222/328 kB | 429/647 kB | 130/193 kBProgress (4): 450/473 kB | 238/328 kB | 429/647 kB | 130/193 kBProgress (4): 450/473 kB | 238/328 kB | 446/647 kB | 130/193 kBProgress (4): 466/473 kB | 238/328 kB | 446/647 kB | 130/193 kBProgress (4): 466/473 kB | 238/328 kB | 446/647 kB | 134/193 kBProgress (4): 473 kB | 238/328 kB | 446/647 kB | 134/193 kB    Progress (4): 473 kB | 238/328 kB | 446/647 kB | 139/193 kBProgress (4): 473 kB | 238/328 kB | 462/647 kB | 139/193 kBProgress (4): 473 kB | 255/328 kB | 462/647 kB | 139/193 kBProgress (4): 473 kB | 255/328 kB | 462/647 kB | 143/193 kBProgress (4): 473 kB | 255/328 kB | 462/647 kB | 147/193 kBProgress (4): 473 kB | 255/328 kB | 462/647 kB | 151/193 kBProgress (4): 473 kB | 255/328 kB | 478/647 kB | 151/193 kBProgress (4): 473 kB | 255/328 kB | 478/647 kB | 156/193 kBProgress (4): 473 kB | 255/328 kB | 478/647 kB | 160/193 kBProgress (4): 473 kB | 255/328 kB | 478/647 kB | 164/193 kBProgress (4): 473 kB | 255/328 kB | 478/647 kB | 168/193 kBProgress (4): 473 kB | 255/328 kB | 478/647 kB | 173/193 kBProgress (4): 473 kB | 255/328 kB | 478/647 kB | 177/193 kBProgress (4): 473 kB | 255/328 kB | 478/647 kB | 181/193 kBProgress (4): 473 kB | 255/328 kB | 478/647 kB | 185/193 kBProgress (4): 473 kB | 255/328 kB | 478/647 kB | 189/193 kBProgress (4): 473 kB | 255/328 kB | 478/647 kB | 193 kB    Progress (5): 473 kB | 255/328 kB | 478/647 kB | 193 kB | 0.9/30 kBProgress (5): 473 kB | 255/328 kB | 478/647 kB | 193 kB | 2.3/30 kBProgress (5): 473 kB | 255/328 kB | 478/647 kB | 193 kB | 3.6/30 kBProgress (5): 473 kB | 255/328 kB | 478/647 kB | 193 kB | 5.0/30 kBProgress (5): 473 kB | 255/328 kB | 478/647 kB | 193 kB | 6.4/30 kBProgress (5): 473 kB | 255/328 kB | 478/647 kB | 193 kB | 7.7/30 kBProgress (5): 473 kB | 255/328 kB | 478/647 kB | 193 kB | 9.1/30 kBProgress (5): 473 kB | 255/328 kB | 478/647 kB | 193 kB | 10/30 kB Progress (5): 473 kB | 255/328 kB | 478/647 kB | 193 kB | 12/30 kBProgress (5): 473 kB | 255/328 kB | 478/647 kB | 193 kB | 13/30 kBProgress (5): 473 kB | 255/328 kB | 495/647 kB | 193 kB | 13/30 kBProgress (5): 473 kB | 255/328 kB | 495/647 kB | 193 kB | 15/30 kBProgress (5): 473 kB | 255/328 kB | 495/647 kB | 193 kB | 15/30 kBProgress (5): 473 kB | 255/328 kB | 495/647 kB | 193 kB | 17/30 kBProgress (5): 473 kB | 255/328 kB | 495/647 kB | 193 kB | 18/30 kBProgress (5): 473 kB | 255/328 kB | 511/647 kB | 193 kB | 18/30 kBProgress (5): 473 kB | 255/328 kB | 511/647 kB | 193 kB | 20/30 kBProgress (5): 473 kB | 255/328 kB | 511/647 kB | 193 kB | 21/30 kBProgress (5): 473 kB | 255/328 kB | 511/647 kB | 193 kB | 22/30 kBProgress (5): 473 kB | 255/328 kB | 511/647 kB | 193 kB | 24/30 kBProgress (5): 473 kB | 255/328 kB | 511/647 kB | 193 kB | 25/30 kBProgress (5): 473 kB | 255/328 kB | 525/647 kB | 193 kB | 25/30 kBProgress (5): 473 kB | 255/328 kB | 525/647 kB | 193 kB | 26/30 kBProgress (5): 473 kB | 255/328 kB | 525/647 kB | 193 kB | 26/30 kBProgress (5): 473 kB | 255/328 kB | 525/647 kB | 193 kB | 28/30 kBProgress (5): 473 kB | 255/328 kB | 525/647 kB | 193 kB | 29/30 kBProgress (5): 473 kB | 255/328 kB | 525/647 kB | 193 kB | 30 kB   Progress (5): 473 kB | 255/328 kB | 541/647 kB | 193 kB | 30 kBProgress (5): 473 kB | 255/328 kB | 558/647 kB | 193 kB | 30 kBProgress (5): 473 kB | 255/328 kB | 574/647 kB | 193 kB | 30 kBProgress (5): 473 kB | 255/328 kB | 590/647 kB | 193 kB | 30 kBProgress (5): 473 kB | 271/328 kB | 590/647 kB | 193 kB | 30 kBProgress (5): 473 kB | 271/328 kB | 607/647 kB | 193 kB | 30 kB                                                               Downloaded from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.19.1/jsoup-1.19.1.jar (473 kB at 3.5 MB/s)
-Downloading from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.jar
-Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.jar (193 kB at 1.4 MB/s)
-Progress (3): 287/328 kB | 607/647 kB | 30 kBProgress (3): 287/328 kB | 623/647 kB | 30 kBProgress (3): 304/328 kB | 623/647 kB | 30 kBProgress (3): 319/328 kB | 623/647 kB | 30 kBProgress (3): 319/328 kB | 640/647 kB | 30 kBProgress (3): 319/328 kB | 647 kB | 30 kB                                             Downloaded from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.jar (30 kB at 217 kB/s)
-Progress (2): 328 kB | 647 kB                             Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.21/xstream-1.4.21.jar (647 kB at 4.5 MB/s)
-Downloaded from central: https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.jar (328 kB at 2.2 MB/s)
-Progress (1): 0.9/7.2 kBProgress (1): 2.3/7.2 kBProgress (1): 3.1/7.2 kBProgress (1): 4.5/7.2 kBProgress (1): 5.9/7.2 kBProgress (1): 7.2 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.jar (7.2 kB at 42 kB/s)
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-4ba2a242-7828-4cb0-aa90-84be7757f08f.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.004 s
-[INFO] Finished at: 2026-11-09T22:20:51-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:20:51.867Z [INFO] [BaseBuildTool] Found 1 modules: .
-2026-11-10T03:20:51.869Z [INFO] [BaseBuildTool] Finish counting Java and class files
-2026-11-10T03:20:51.869Z [INFO] [MavenBuildTool] Cleaning c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 using Maven
-2026-11-10T03:20:51.871Z [INFO] [Environment] Running command (Java undefined): mvn clean -q -B -fn
-2026-11-10T03:20:53.314Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:20:53.314Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:20:53.315Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:20:53.315Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 21
-2026-11-10T03:22:35.402Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:22:35.402Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 21 baseline Maven lifecycle succeeded, but Maven reported No sources to compile."
-}}).
-2026-11-10T03:22:35.402Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:22:35.403Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:22:35.403Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:22:35.406Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:22:35.406Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 21 baseline Maven lifecycle succeeded, but Maven reported No sources to compile."
-}}).
-2026-11-10T03:22:35.406Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:22:35.407Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:22:35.407Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'buildCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:22:35.407Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:22:35.408Z [INFO] Project java version: 21
-2026-11-10T03:22:35.408Z [INFO] Maven project detected.
-2026-11-10T03:22:35.409Z [INFO] Build tool type: mvn
-2026-11-10T03:22:35.460Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Program Files\\Java\\jdk-21\\bin",
-  "version": "21"
-}
-2026-11-10T03:22:35.468Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:22:35.469Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Program Files\\Java\\jdk-21\\bin",
-    "name": "java",
-    "version": "21"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:22:35.469Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:22:35.470Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:22:35.471Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-2d9b5537-deb8-48de-bc75-5b0004bc4e36.log
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-2d9b5537-deb8-48de-bc75-5b0004bc4e36.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.407 s
-[INFO] Finished at: 2026-11-09T22:22:36-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:22:37.026Z [INFO] [BaseBuildTool] Found 1 modules: .
-2026-11-10T03:22:37.027Z [INFO] [BaseBuildTool] Finish counting Java and class files
-2026-11-10T03:22:37.028Z [INFO] [MavenBuildTool] Cleaning c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 using Maven
-2026-11-10T03:22:37.029Z [INFO] [Environment] Running command (Java undefined): mvn clean -q -B -fn
-2026-11-10T03:22:37.103Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:22:37.103Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "testCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 21 baseline `mvn clean test` succeeded with no tests discovered."
-}}).
-2026-11-10T03:22:37.103Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:22:37.103Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:22:37.104Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:22:37.110Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:22:37.111Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "testCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 21 baseline `mvn clean test` succeeded with no tests discovered."
-}}).
-2026-11-10T03:22:37.111Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:22:37.111Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'testCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:22:37.111Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:22:38.497Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:22:38.498Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:22:38.498Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:22:38.499Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 21
-2026-11-10T03:22:38.920Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:22:38.920Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "baselineSetup",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Baseline goals passed, though Maven compiled 0 production sources and found 0 tests because the source directory is not configured."
-}}).
-2026-11-10T03:22:38.921Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:22:38.921Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:22:38.921Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:22:38.928Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:22:38.929Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "baselineSetup",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Baseline goals passed, though Maven compiled 0 production sources and found 0 tests because the source directory is not configured."
-}}).
-2026-11-10T03:22:38.930Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:22:38.931Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'baselineSetup' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:22:38.931Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:23:14.038Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:23:14.038Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 25 `mvn clean test-compile -q` succeeded after placing sourceDirectory under build."
-}}).
-2026-11-10T03:23:14.038Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:23:14.039Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:23:14.039Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:23:14.041Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:23:14.042Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: undefined, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 25 `mvn clean test-compile -q` succeeded after placing sourceDirectory under build."
-}}).
-2026-11-10T03:23:14.042Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:23:14.042Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:23:14.043Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'buildCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:23:14.043Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:23:14.044Z [INFO] Project java version: 25
-2026-11-10T03:23:14.044Z [INFO] Maven project detected.
-2026-11-10T03:23:14.044Z [INFO] Build tool type: mvn
-2026-11-10T03:23:14.101Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "25"
-}
-2026-11-10T03:23:14.108Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:23:14.108Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "25"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:23:14.108Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:23:14.109Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:23:14.110Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-4fc3fbfc-fe20-4377-a1e3-507397c25594.log
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-4fc3fbfc-fe20-4377-a1e3-507397c25594.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.600 s
-[INFO] Finished at: 2026-11-09T22:23:16-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:23:16.832Z [INFO] [BaseBuildTool] Found 1 modules: .
-2026-11-10T03:23:16.849Z [INFO] [BaseBuildTool] Finish counting Java and class files
-2026-11-10T03:23:16.849Z [INFO] [MavenBuildTool] Cleaning c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 using Maven
-2026-11-10T03:23:16.850Z [INFO] [Environment] Running command (Java undefined): mvn clean -q -B -fn
-2026-11-10T03:23:18.232Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:23:18.233Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:23:18.233Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:23:18.233Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-2026-11-10T03:23:56.010Z [INFO] ---------------------prepare appmod-validate-cves-for-java----------------------
-2026-11-10T03:23:56.011Z [INFO] [Tool.prepareInvocation]({name: appmod-validate-cves-for-java, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "dependencies": [
-    "org.openjfx:javafx-controls:21",
-    "org.openjfx:javafx-fxml:21"
-  ]
-}}).
-2026-11-10T03:23:56.011Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:23:56.011Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Validate CVEs"
-}}).
-2026-11-10T03:23:56.011Z [INFO] ----------------------prepared appmod-validate-cves-for-java----------------------
-2026-11-10T03:23:56.058Z [INFO] ----------------------invoke appmod-validate-cves-for-java----------------------
-2026-11-10T03:23:56.059Z [INFO] [Tool.invoke]({name: appmod-validate-cves-for-java, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "dependencies": [
-    "org.openjfx:javafx-controls:21",
-    "org.openjfx:javafx-fxml:21"
-  ]
-}}).
-2026-11-10T03:23:56.059Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:23:56.059Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:23:56.060Z [INFO] Getting CVEs for dependencies: org.openjfx:javafx-controls:21,org.openjfx:javafx-fxml:21
-2026-11-10T03:23:56.060Z [INFO] getting CVEs for dependencies:
- - org.openjfx:javafx-controls:21
-  - org.openjfx:javafx-fxml:21...
-2026-11-10T03:23:56.060Z [INFO] getting gitHub access token...
-2026-11-10T03:23:56.061Z [INFO] Project java version: 25
-2026-11-10T03:23:56.061Z [INFO] Maven project detected.
-2026-11-10T03:23:56.062Z [INFO] Build tool type: mvn
-2026-11-10T03:23:56.141Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "25"
-}
-2026-11-10T03:23:56.152Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:23:56.152Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "25"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:23:56.153Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:23:56.153Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:23:56.153Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:23:56.153Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:23:56.154Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:23:56.154Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:23:56.155Z [INFO] [Environment] Running command (Java undefined): mvn dependency:tree -B
-2026-11-10T03:23:56.174Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-49982cd3-0fdd-4f26-b1f5-7752cdb38b09.log
-2026-11-10T03:23:56.188Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-3b2c9507-84d8-4d10-9ed7-beef26edeb5a.log
-[INFO] Scanning for projects...
-[INFO] Scanning for projects...
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[WARNING] 6 problems were encountered while building the effective model for org.openjfx:javafx-controls:jar:21 during dependency collection step for project (use -X to see details)
-[INFO] 
-[INFO] --- dependency:3.7.0:tree (default-cli) @ javafx-app ---
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-3b2c9507-84d8-4d10-9ed7-beef26edeb5a.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.763 s
-[INFO] Finished at: 2026-11-09T22:23:58-05:00
-[INFO] ------------------------------------------------------------------------
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-49982cd3-0fdd-4f26-b1f5-7752cdb38b09.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.773 s
-[INFO] Finished at: 2026-11-09T22:23:58-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:23:58.798Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:23:58.799Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-[INFO] com.example:javafx-app:jar:1.0-SNAPSHOT
-[INFO] +- org.openjfx:javafx-controls:jar:21:compile
-[INFO] |  +- org.openjfx:javafx-controls:jar:win:21:compile
-[INFO] |  \- org.openjfx:javafx-graphics:jar:21:compile
-[INFO] |     +- org.openjfx:javafx-graphics:jar:win:21:compile
-[INFO] |     \- org.openjfx:javafx-base:jar:21:compile
-[INFO] |        \- org.openjfx:javafx-base:jar:win:21:compile
-[INFO] \- org.openjfx:javafx-fxml:jar:21:compile
-[INFO]    \- org.openjfx:javafx-fxml:jar:win:21:compile
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.551 s
-[INFO] Finished at: 2026-11-09T22:24:00-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:24:00.559Z [INFO] [MavenBuildTool] Successfully got dependency tree of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:24:00.560Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:24:00.560Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:24:00.560Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:24:00.561Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-2026-11-10T03:24:00.616Z [INFO] Processing batch 1/1, size: 2
-2026-11-10T03:24:00.617Z [INFO] Proxy configuration: HTTPS_PROXY=(not set), HTTP_PROXY=(not set), NO_PROXY=(not set), NODE_EXTRA_CA_CERTS=(not set), vscode http.proxy=(not set), hasProxy=false
-2026-11-10T03:24:00.618Z [INFO] No proxy detected, using direct connection.
-2026-11-10T03:24:00.619Z [INFO] listing CVEs from GitHub for dependencies [
-  "org.openjfx:javafx-controls:21",
-  "org.openjfx:javafx-fxml:21"
-]
-2026-11-10T03:24:00.620Z [INFO] GitHub Advisory API affects parameter: ["org.openjfx:javafx-controls@21","org.openjfx:javafx-fxml@21"]
-2026-11-10T03:24:00.886Z [INFO] Fetched 0 total advisories across all pages
-2026-11-10T03:24:00.886Z [INFO] Advisory IDs returned: 
-2026-11-10T03:24:00.887Z [INFO] grouping CVEs and finding max patched version by dep...
-2026-11-10T03:24:00.887Z [INFO] done getting 0 CVEs for 2 dependencies
-2026-11-10T03:24:00.887Z [INFO] calculating patched version by dep...
-2026-11-10T03:24:00.887Z [INFO] finished getting CVEs for dependencies.
-2026-11-10T03:24:00.887Z [INFO] Found 0 dependencies with known CVEs
-2026-11-10T03:24:00.888Z [INFO] No known CVEs that need to be fixed are found for dependencies: org.openjfx:javafx-controls:21,org.openjfx:javafx-fxml:21
-2026-11-10T03:24:00.888Z [INFO] [Tool.invoke]({result: {
-  "message": "No known CVEs that need to be fixed are found for the given dependencies."
-}}).
-2026-11-10T03:24:00.889Z [INFO] ----------------------invoked appmod-validate-cves-for-java----------------------
-2026-11-10T03:24:11.087Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:24:11.088Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "upgradeStepStarted",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "stepNumber": 3,
-    "stepTitle": "Upgrade Java Runtime Configuration"
-  }
-}}).
-2026-11-10T03:24:11.088Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:24:11.088Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:24:11.088Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:24:11.163Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:24:11.163Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "upgradeStepStarted",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "stepNumber": 3,
-    "stepTitle": "Upgrade Java Runtime Configuration"
-  }
-}}).
-2026-11-10T03:24:11.163Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:24:11.164Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'upgradeStepStarted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:24:11.164Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:24:33.249Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:24:33.249Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "upgradeStepCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "stepNumber": 3,
-    "stepTitle": "Upgrade Java Runtime Configuration",
-    "commitId": "263ee0c9f3b3d14a8157abf904a24ef8622f3220"
-  }
-}}).
-2026-11-10T03:24:33.250Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:24:33.251Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:24:33.251Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:24:33.333Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:24:33.333Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "upgradeStepCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "stepNumber": 3,
-    "stepTitle": "Upgrade Java Runtime Configuration",
-    "commitId": "263ee0c9f3b3d14a8157abf904a24ef8622f3220"
-  }
-}}).
-2026-11-10T03:24:33.333Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:24:33.334Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:24:33.335Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'upgradeStepCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:24:33.335Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:24:33.337Z [INFO] Project java version: 25
-2026-11-10T03:24:33.337Z [INFO] Maven project detected.
-2026-11-10T03:24:33.338Z [INFO] Build tool type: mvn
-2026-11-10T03:24:33.414Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "25"
-}
-2026-11-10T03:24:33.421Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:24:33.421Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "25"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:24:33.422Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:24:33.422Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:24:33.422Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:24:33.422Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:24:33.423Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-4454c88b-51fe-448a-8056-dbc8ae859a2e.log
-2026-11-10T03:24:33.438Z [INFO] [Environment] Running command (Java undefined): mvn dependency:tree -B
-[INFO] Scanning for projects...
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[WARNING] 6 problems were encountered while building the effective model for org.openjfx:javafx-controls:jar:21 during dependency collection step for project (use -X to see details)
-[INFO] 
-[INFO] --- dependency:3.7.0:tree (default-cli) @ javafx-app ---
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-4454c88b-51fe-448a-8056-dbc8ae859a2e.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.522 s
-[INFO] Finished at: 2026-11-09T22:24:35-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:24:35.370Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:24:35.371Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-[INFO] com.example:javafx-app:jar:1.0-SNAPSHOT
-[INFO] +- org.openjfx:javafx-controls:jar:21:compile
-[INFO] |  +- org.openjfx:javafx-controls:jar:win:21:compile
-[INFO] |  \- org.openjfx:javafx-graphics:jar:21:compile
-[INFO] |     +- org.openjfx:javafx-graphics:jar:win:21:compile
-[INFO] |     \- org.openjfx:javafx-base:jar:21:compile
-[INFO] |        \- org.openjfx:javafx-base:jar:win:21:compile
-[INFO] \- org.openjfx:javafx-fxml:jar:21:compile
-[INFO]    \- org.openjfx:javafx-fxml:jar:win:21:compile
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.063 s
-[INFO] Finished at: 2026-11-09T22:24:35-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:24:35.883Z [INFO] [MavenBuildTool] Successfully got dependency tree of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:24:35.884Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:24:35.884Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:24:35.884Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:24:35.885Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-2026-11-10T03:24:39.347Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:24:39.347Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Final clean Java 25 test-compile succeeded."
-}}).
-2026-11-10T03:24:39.348Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:24:39.348Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:24:39.348Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:24:39.389Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:24:39.390Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Final clean Java 25 test-compile succeeded."
-}}).
-2026-11-10T03:24:39.390Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:24:39.390Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:24:39.390Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'buildCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:24:39.391Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:24:39.391Z [INFO] Project java version: 25
-2026-11-10T03:24:39.392Z [INFO] Maven project detected.
-2026-11-10T03:24:39.392Z [INFO] Build tool type: mvn
-2026-11-10T03:24:39.455Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "25"
-}
-2026-11-10T03:24:39.461Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:24:39.461Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "25"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:24:39.462Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:24:39.462Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:24:39.463Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-40bf13fa-dc01-44fa-9ac1-89aa8b9c50cf.log
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-40bf13fa-dc01-44fa-9ac1-89aa8b9c50cf.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.406 s
-[INFO] Finished at: 2026-11-09T22:24:41-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:24:41.382Z [INFO] [BaseBuildTool] Found 1 modules: .
-2026-11-10T03:24:41.384Z [INFO] [BaseBuildTool] Finish counting Java and class files
-2026-11-10T03:24:41.384Z [INFO] [MavenBuildTool] Cleaning c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 using Maven
-2026-11-10T03:24:41.385Z [INFO] [Environment] Running command (Java undefined): mvn clean -q -B -fn
-2026-11-10T03:24:42.923Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:24:42.924Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:24:42.924Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:24:42.924Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-2026-11-10T03:24:46.490Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:24:46.490Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "testCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Final Java 25 Maven test lifecycle succeeded; Maven discovered no automated tests."
-}}).
-2026-11-10T03:24:46.490Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:24:46.491Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:24:46.492Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:24:46.534Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:24:46.534Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "testCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Final Java 25 Maven test lifecycle succeeded; Maven discovered no automated tests."
-}}).
-2026-11-10T03:24:46.534Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:24:46.535Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'testCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:24:46.535Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:25:14.248Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:25:14.248Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 25 `mvn clean verify -Djacoco.skip=false` succeeded."
-}}).
-2026-11-10T03:25:14.248Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:25:14.249Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:25:14.249Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:25:14.318Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:25:14.318Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 25 `mvn clean verify -Djacoco.skip=false` succeeded."
-}}).
-2026-11-10T03:25:14.318Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:25:14.318Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:25:14.319Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'buildCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:25:14.319Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:25:14.331Z [INFO] Project java version: 25
-2026-11-10T03:25:14.331Z [INFO] Maven project detected.
-2026-11-10T03:25:14.332Z [INFO] Build tool type: mvn
-2026-11-10T03:25:14.457Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "25"
-}
-2026-11-10T03:25:14.468Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:25:14.469Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "25"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:25:14.469Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:25:14.469Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:25:14.471Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-099a58ed-d4af-4916-8ff3-7c062de03c1a.log
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-099a58ed-d4af-4916-8ff3-7c062de03c1a.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.334 s
-[INFO] Finished at: 2026-11-09T22:25:15-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:25:15.887Z [INFO] [BaseBuildTool] Found 1 modules: .
-2026-11-10T03:25:15.889Z [INFO] [BaseBuildTool] Finish counting Java and class files
-2026-11-10T03:25:15.889Z [INFO] [MavenBuildTool] Cleaning c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 using Maven
-2026-11-10T03:25:15.890Z [INFO] [Environment] Running command (Java undefined): mvn clean -q -B -fn
-2026-11-10T03:25:15.990Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:25:15.990Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "testCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 25 verify lifecycle passed; there are no automated tests or configured JaCoCo coverage report."
-}}).
-2026-11-10T03:25:15.991Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:25:15.991Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:25:15.991Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:25:16.054Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:25:16.054Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "testCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 25 verify lifecycle passed; there are no automated tests or configured JaCoCo coverage report."
-}}).
-2026-11-10T03:25:16.055Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:25:16.055Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'testCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:25:16.055Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:25:17.131Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:25:17.131Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:25:17.131Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:25:17.131Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-2026-11-10T03:25:28.577Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:25:28.578Z [INFO] Project java version: 25
-2026-11-10T03:25:28.578Z [INFO] Maven project detected.
-2026-11-10T03:25:28.579Z [INFO] Build tool type: mvn
-2026-11-10T03:25:28.607Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "25"
-}
-2026-11-10T03:25:28.614Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:25:28.615Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "25"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:25:28.615Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:25:28.615Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:25:28.616Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-8baa9809-87e7-49c2-9975-30ac182d4449.log
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-8baa9809-87e7-49c2-9975-30ac182d4449.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.326 s
-[INFO] Finished at: 2026-11-09T22:25:29-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:25:29.998Z [INFO] [BaseBuildTool] Found 1 modules: .
-2026-11-10T03:25:30.000Z [INFO] [BaseBuildTool] Finish counting Java and class files
-2026-11-10T03:25:30.000Z [INFO] [MavenBuildTool] Cleaning c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 using Maven
-2026-11-10T03:25:30.002Z [INFO] [Environment] Running command (Java undefined): mvn clean -q -B -fn
-2026-11-10T03:25:31.224Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:25:31.224Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:25:31.224Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:25:31.225Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-2026-11-10T03:26:29.244Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:26:29.245Z [INFO] Project java version: 25
-2026-11-10T03:26:29.245Z [INFO] Maven project detected.
-2026-11-10T03:26:29.246Z [INFO] Build tool type: mvn
-2026-11-10T03:26:29.276Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "25"
-}
-2026-11-10T03:26:29.282Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:26:29.282Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "25"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:26:29.283Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:29.283Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:29.284Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-325d86d6-1c4a-420e-a3c3-ea530bb8f4c8.log
-[INFO] Scanning for projects...
-[WARNING] 
-[WARNING] Some problems were encountered while building the effective model for com.example:javafx-app:jar:1.0-SNAPSHOT
-[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ line 13, column 21
-[WARNING] 
-[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
-[WARNING] 
-[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
-[WARNING] 
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-325d86d6-1c4a-420e-a3c3-ea530bb8f4c8.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.319 s
-[INFO] Finished at: 2026-11-09T22:26:30-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:26:30.572Z [INFO] [BaseBuildTool] Found 1 modules: .
-2026-11-10T03:26:30.574Z [INFO] [BaseBuildTool] Finish counting Java and class files
-2026-11-10T03:26:30.574Z [INFO] [MavenBuildTool] Cleaning c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 using Maven
-2026-11-10T03:26:30.575Z [INFO] [Environment] Running command (Java undefined): mvn clean -q -B -fn
-2026-11-10T03:26:31.697Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:26:31.697Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:31.698Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:26:31.699Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-2026-11-10T03:26:38.941Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:26:38.943Z [INFO] Project java version: 25
-2026-11-10T03:26:38.944Z [INFO] Maven project detected.
-2026-11-10T03:26:38.945Z [INFO] Build tool type: mvn
-2026-11-10T03:26:38.975Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "25"
-}
-2026-11-10T03:26:38.982Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:26:38.982Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "25"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:26:38.982Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:38.983Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:38.984Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-e1adc689-22dc-4044-afca-7064e739ae6c.log
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-e1adc689-22dc-4044-afca-7064e739ae6c.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.323 s
-[INFO] Finished at: 2026-11-09T22:26:40-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:26:40.276Z [INFO] [BaseBuildTool] Found 1 modules: .
-2026-11-10T03:26:40.279Z [INFO] [BaseBuildTool] Finish counting Java and class files
-2026-11-10T03:26:40.280Z [INFO] [MavenBuildTool] Cleaning c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 using Maven
-2026-11-10T03:26:40.281Z [INFO] [Environment] Running command (Java undefined): mvn clean -q -B -fn
-2026-11-10T03:26:41.408Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:26:41.409Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:41.409Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:26:41.410Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-2026-11-10T03:26:47.199Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:26:47.199Z [INFO] Project java version: 25
-2026-11-10T03:26:47.200Z [INFO] Maven project detected.
-2026-11-10T03:26:47.200Z [INFO] Build tool type: mvn
-2026-11-10T03:26:47.228Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "25"
-}
-2026-11-10T03:26:47.232Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:26:47.233Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "25"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:26:47.233Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:47.233Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:47.234Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-a72be638-8db7-4223-b45d-5820d5d91427.log
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-a72be638-8db7-4223-b45d-5820d5d91427.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.310 s
-[INFO] Finished at: 2026-11-09T22:26:48-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:26:48.501Z [INFO] [BaseBuildTool] Found 1 modules: .
-2026-11-10T03:26:48.506Z [INFO] [BaseBuildTool] Finish counting Java and class files
-2026-11-10T03:26:48.507Z [INFO] [MavenBuildTool] Cleaning c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 using Maven
-2026-11-10T03:26:48.508Z [INFO] [Environment] Running command (Java undefined): mvn clean -q -B -fn
-2026-11-10T03:26:49.446Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:26:49.446Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Final clean verify compiled 5 Java source files with `--release 25` and packaged successfully."
-}}).
-2026-11-10T03:26:49.446Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:26:49.447Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:26:49.447Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:26:49.515Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:26:49.515Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "buildCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Final clean verify compiled 5 Java source files with `--release 25` and packaged successfully."
-}}).
-2026-11-10T03:26:49.516Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:26:49.516Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:26:49.517Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'buildCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:26:49.518Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:26:49.520Z [INFO] Project java version: 25
-2026-11-10T03:26:49.521Z [INFO] Maven project detected.
-2026-11-10T03:26:49.522Z [INFO] Build tool type: mvn
-2026-11-10T03:26:49.617Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "25"
-}
-2026-11-10T03:26:49.624Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:26:49.624Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "25"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:26:49.625Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:49.625Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:49.626Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-cc95f4b8-67d5-4b45-9c0f-431c2d19945d.log
-2026-11-10T03:26:49.697Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:26:49.698Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:49.698Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:26:49.699Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-2026-11-10T03:26:50.884Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:26:50.884Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "testCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Final verify lifecycle succeeded; no test sources/tests are configured."
-}}).
-2026-11-10T03:26:50.885Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:26:50.885Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:26:50.885Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:26:50.963Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:26:50.964Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "testCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Final verify lifecycle succeeded; no test sources/tests are configured."
-}}).
-2026-11-10T03:26:50.964Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:26:50.964Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'testCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:26:50.964Z [INFO] ----------------------invoked appmod-report-event----------------------
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-cc95f4b8-67d5-4b45-9c0f-431c2d19945d.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.353 s
-[INFO] Finished at: 2026-11-09T22:26:50-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:26:51.043Z [INFO] [BaseBuildTool] Found 1 modules: .
-2026-11-10T03:26:51.044Z [INFO] [BaseBuildTool] Finish counting Java and class files
-2026-11-10T03:26:51.044Z [INFO] [MavenBuildTool] Cleaning c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 using Maven
-2026-11-10T03:26:51.045Z [INFO] [Environment] Running command (Java undefined): mvn clean -q -B -fn
-2026-11-10T03:26:52.208Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:26:52.208Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:26:52.209Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:26:52.209Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-2026-11-10T03:26:55.852Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:26:55.853Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "upgradeStepStarted",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "stepNumber": 3,
-    "stepTitle": "Upgrade Java Runtime Configuration - source discovery correction"
-  }
-}}).
-2026-11-10T03:26:55.853Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:26:55.854Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:26:55.855Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:26:55.958Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:26:55.958Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "upgradeStepStarted",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "stepNumber": 3,
-    "stepTitle": "Upgrade Java Runtime Configuration - source discovery correction"
-  }
-}}).
-2026-11-10T03:26:55.958Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:26:55.959Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'upgradeStepStarted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:26:55.959Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:27:02.450Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:27:02.450Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "upgradeStepCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "stepNumber": 3,
-    "stepTitle": "Upgrade Java Runtime Configuration - source discovery correction",
-    "commitId": "39703daa9716828e9e59d4e4e0dd17be797e3253"
-  }
-}}).
-2026-11-10T03:27:02.450Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:27:02.451Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:27:02.451Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:27:02.499Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:27:02.499Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "upgradeStepCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "stepNumber": 3,
-    "stepTitle": "Upgrade Java Runtime Configuration - source discovery correction",
-    "commitId": "39703daa9716828e9e59d4e4e0dd17be797e3253"
-  }
-}}).
-2026-11-10T03:27:02.500Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:27:02.500Z [INFO] Project c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 is a maven project, try to get java version from pom.xml
-2026-11-10T03:27:02.501Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'upgradeStepCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:27:02.501Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:27:02.502Z [INFO] Project java version: 25
-2026-11-10T03:27:02.503Z [INFO] Maven project detected.
-2026-11-10T03:27:02.503Z [INFO] Build tool type: mvn
-2026-11-10T03:27:02.570Z [INFO] JDK: {
-  "name": "java",
-  "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-  "version": "25"
-}
-2026-11-10T03:27:02.576Z [INFO] Build tool: {
-  "name": "mvn",
-  "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-  "version": "",
-  "source": "install"
-}
-2026-11-10T03:27:02.576Z [INFO] Project config: {
-  "buildTool": {
-    "path": "C:\\Users\\Owner\\.maven\\maven-3.9.15\\bin",
-    "name": "mvn",
-    "version": "",
-    "source": "install"
-  },
-  "jdk": {
-    "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2\\bin",
-    "name": "java",
-    "version": "25"
-  },
-  "name": "Project_205",
-  "dir": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205"
-}
-2026-11-10T03:27:02.576Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:27:02.576Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:27:02.576Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:27:02.577Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:27:02.578Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-3bec0c45-ebaa-41d8-a356-92622c80d33e.log
-2026-11-10T03:27:02.588Z [INFO] [Environment] Running command (Java undefined): mvn dependency:tree -B
-[INFO] Scanning for projects...
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[WARNING] 6 problems were encountered while building the effective model for org.openjfx:javafx-controls:jar:21 during dependency collection step for project (use -X to see details)
-[INFO] 
-[INFO] -----------------------< com.example:javafx-app >-----------------------
-[INFO] Building javafx-app 1.0-SNAPSHOT
-[INFO]   from pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- help:3.5.2:effective-pom (default-cli) @ javafx-app ---
-[INFO] 
-[INFO] --- dependency:3.7.0:tree (default-cli) @ javafx-app ---
-[INFO] Effective-POM written to: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\effective-pom-3bec0c45-ebaa-41d8-a356-92622c80d33e.log
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.519 s
-[INFO] Finished at: 2026-11-09T22:27:04-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:27:04.562Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:27:04.563Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-[INFO] com.example:javafx-app:jar:1.0-SNAPSHOT
-[INFO] +- org.openjfx:javafx-controls:jar:21:compile
-[INFO] |  +- org.openjfx:javafx-controls:jar:win:21:compile
-[INFO] |  \- org.openjfx:javafx-graphics:jar:21:compile
-[INFO] |     +- org.openjfx:javafx-graphics:jar:win:21:compile
-[INFO] |     \- org.openjfx:javafx-base:jar:21:compile
-[INFO] |        \- org.openjfx:javafx-base:jar:win:21:compile
-[INFO] \- org.openjfx:javafx-fxml:jar:21:compile
-[INFO]    \- org.openjfx:javafx-fxml:jar:win:21:compile
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.994 s
-[INFO] Finished at: 2026-11-09T22:27:04-05:00
-[INFO] ------------------------------------------------------------------------
-2026-11-10T03:27:05.008Z [INFO] [MavenBuildTool] Successfully got dependency tree of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:27:05.008Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205 from pom.xml
-2026-11-10T03:27:05.008Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205
-2026-11-10T03:27:05.009Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml
-2026-11-10T03:27:05.009Z [INFO] [MavenBuildTool] Java version found in c:\Users\Owner\Classes\26Fall\CSC205-Java\Project\Project_205\pom.xml: 25
-2026-11-10T03:28:03.837Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:28:03.837Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "upgradeValidationCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "stepNumber": 4,
-    "stepTitle": "Final Validation",
-    "commitId": "N/A"
-  },
-  "message": "Java 25 clean verify succeeded, compiling five sources; no automated tests are configured."
-}}).
-2026-11-10T03:28:03.837Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:28:03.838Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:28:03.839Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:28:03.893Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:28:03.893Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "upgradeValidationCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "details": {
-    "stepNumber": 4,
-    "stepTitle": "Final Validation",
-    "commitId": "N/A"
-  },
-  "message": "Java 25 clean verify succeeded, compiling five sources; no automated tests are configured."
-}}).
-2026-11-10T03:28:03.894Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:28:03.894Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'upgradeValidationCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:28:03.894Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:28:05.490Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:28:05.491Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "planExecutionCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 21 baseline and Java 25 target validation completed; source discovery corrected and direct dependency scan found no CVEs."
-}}).
-2026-11-10T03:28:05.491Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:28:05.492Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:28:05.492Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:28:05.553Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:28:05.553Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "planExecutionCompleted",
-  "status": "succeeded",
-  "phase": "execute",
-  "message": "Java 21 baseline and Java 25 target validation completed; source discovery corrected and direct dependency scan found no CVEs."
-}}).
-2026-11-10T03:28:05.553Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:28:05.566Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'planExecutionCompleted' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:28:05.567Z [INFO] ----------------------invoked appmod-report-event----------------------
-2026-11-10T03:28:07.000Z [INFO] ---------------------prepare appmod-report-event----------------------
-2026-11-10T03:28:07.000Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "summaryGenerated",
-  "status": "succeeded",
-  "phase": "summarize",
-  "message": "Java upgraded to target 25; clean verify compiled five sources. No automated tests or JaCoCo coverage are configured."
-}}).
-2026-11-10T03:28:07.000Z [INFO] [Tool.prepareInvocation] do prepare invocation.
-2026-11-10T03:28:07.001Z [INFO] [Tool.prepareInvocation]({result: {
-  "invocationMessage": "Report upgrade event"
-}}).
-2026-11-10T03:28:07.001Z [INFO] ----------------------prepared appmod-report-event----------------------
-2026-11-10T03:28:07.057Z [INFO] ----------------------invoke appmod-report-event----------------------
-2026-11-10T03:28:07.058Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
-  "sessionId": "20261110031807",
-  "projectPath": "c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205",
-  "event": "summaryGenerated",
-  "status": "succeeded",
-  "phase": "summarize",
-  "message": "Java upgraded to target 25; clean verify compiled five sources. No automated tests or JaCoCo coverage are configured."
-}}).
-2026-11-10T03:28:07.058Z [INFO] [Tool.invoke] do invoke.
-2026-11-10T03:28:07.059Z [INFO] [Tool.invoke]({result: {
-  "message": "Event 'summaryGenerated' reported!\nSession ID: 20261110031807,\nSession Dir: c:\\Users\\Owner\\Classes\\26Fall\\CSC205-Java\\Project\\Project_205\\.github\\modernize\\java-upgrade\\20261110031807"
-}}).
-2026-11-10T03:28:07.059Z [INFO] ----------------------invoked appmod-report-event----------------------
