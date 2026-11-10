@@ -30,6 +30,7 @@ public class RealEstateListings extends Application {
     hBox.getChildren().addAll(find, another);
 
     // Set the scene
+    hBox.setAlignment(Pos.CENTER);
     Scene scene = new Scene(hBox);
     stage.setScene(scene);
     stage.show();
@@ -37,15 +38,19 @@ public class RealEstateListings extends Application {
 
   public void findingScene(Stage stage) {
     // VBox
-    VBox vBox = new VBox();
+    VBox vBox = new VBox(10);
 
     // Title
     Label title = new Label("Real Estate Listings");
+    title.setStyle("-fx-font-size: 24px; -fx-font-weight: bold;");
     title.setAlignment(Pos.CENTER);
     vBox.getChildren().addAll(title);
 
     // GridPane
     GridPane gPane = new GridPane();
+    gPane.setHgap(10);
+    gPane.setVgap(10);
+
     TextField minPrice = new TextField();
     TextField maxPrice = new TextField();
     TextField minArea = new TextField();
@@ -96,6 +101,9 @@ public class RealEstateListings extends Application {
       gPane.add(chosenHomeTF(), 0, 6, 2, 1);
     });
 
+    HBox hBox = new HBox(10);
+    hBox.getChildren().addAll(find, another);
+
     Button reset = new Button("Reset");
     reset.setOnAction(e -> {
       find.setDisable(false);
@@ -105,7 +113,10 @@ public class RealEstateListings extends Application {
     });
 
     // Set the scene
-    vBox.getChildren().addAll(gPane, new HBox(find, another), reset);
+    gPane.setAlignment(Pos.CENTER);
+    hBox.setAlignment(Pos.CENTER);
+    reset.setAlignment(Pos.CENTER);
+    vBox.getChildren().addAll(gPane, hBox, reset);
     vBox.setAlignment(Pos.CENTER);
     Scene scene = new Scene(vBox);
     stage.setScene(scene);

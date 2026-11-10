@@ -1,0 +1,29 @@
+{
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-25",
+            "path": "C:\\Users\\Owner\\AppData\\Local\\jdks\\jdk-25.0.2",
+            "default": true
+        }
+    ],
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Owner\\Downloads\\javafx-27_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\\javafx.base.jar",
+        "c:\\Users\\Owner\\Downloads\\javafx-27_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\\javafx.controls.jar",
+        "c:\\Users\\Owner\\Downloads\\javafx-27_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\\javafx.fxml.jar",
+        "c:\\Users\\Owner\\Downloads\\javafx-27_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\\javafx.graphics.jar",
+        "c:\\Users\\Owner\\Downloads\\javafx-27_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\\javafx.media.jar",
+        "c:\\Users\\Owner\\Downloads\\javafx-27_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\\javafx.swing.jar",
+        "c:\\Users\\Owner\\Downloads\\javafx-27_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\\javafx.web.jar",
+        "c:\\Users\\Owner\\Downloads\\javafx-27_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\\javafx-swt.jar",
+        "c:\\Users\\Owner\\Downloads\\javafx-27_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\\jdk.jsobject.jar",
+        "c:\\Users\\Owner\\Downloads\\javafx-27_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\\jfx.incubator.input.jar",
+        "c:\\Users\\Owner\\Downloads\\javafx-27_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\\jfx.incubator.richtext.jar"
+    ],
+    "js/ts.format.enabled": false,
+    "js/ts.format.indentSwitchCase": false,
+    "js/ts.format.insertSpaceAfterCommaDelimiter": false,
+    "C_Cpp.formatting": "disabled",
+    "json.format.enable": false,
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
