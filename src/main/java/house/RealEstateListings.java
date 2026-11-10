@@ -70,12 +70,16 @@ public class RealEstateListings extends Application {
     gPane.add(maxBeds, 1, 5);
 
     // Buttons
-    
     find.setOnAction(e -> {
-      setDefaultValues(minPrice, maxPrice, minArea, maxArea, minBeds, maxBeds);
-      // if (minPrice.getText().isBlank() || maxPrice.getText().isBlank() || minArea.getText().isBlank() || maxArea.getText().isBlank() || minBeds.getText().isBlank() || maxBeds.getText().isBlank()) {}
-      
-      Criteria c = new Criteria(Integer.parseInt(minPrice.getText()), Integer.parseInt(maxPrice.getText()), Integer.parseInt(minArea.getText()), Integer.parseInt(maxArea.getText()), Integer.parseInt(minBeds.getText()), Integer.parseInt(maxBeds.getText()));
+      int minP, maxP, minA, maxA, minB, maxB;
+      minP = (minPrice.getText().isBlank())? 0 : Integer.parseInt(minPrice.getText());
+      maxP = (maxPrice.getText().isBlank())? Integer.MAX_VALUE : Integer.parseInt(maxPrice.getText());
+      minA = (minArea.getText().isBlank())? 0 : Integer.parseInt(minArea.getText());
+      maxA = (maxArea.getText().isBlank())? Integer.MAX_VALUE : Integer.parseInt(maxArea.getText());
+      minB = (minBeds.getText().isBlank())? 0 : Integer.parseInt(minBeds.getText());
+      maxB = (maxBeds.getText().isBlank())? Integer.MAX_VALUE : Integer.parseInt(maxBeds.getText());
+
+      Criteria c = new Criteria(minP, maxP, minA, maxA, minB, maxB);
       list = availableHouses.getSatisfiedHouses(c);
 
       GridPane.setColumnSpan(gPane, 6);
@@ -109,10 +113,6 @@ public class RealEstateListings extends Application {
     Scene scene = new Scene(vBox);
     stage.setScene(scene);
     stage.show();
-  }
-
-  public void setDefaultValues(TextField minP, TextField maxP, TextField minA, TextField maxA, TextField minB, TextField maxB) {
-    switch () {}
   }
 
   public HBox chosenHomeTF() {
