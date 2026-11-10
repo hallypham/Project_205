@@ -3,10 +3,7 @@ package house;
 import javafx.application.*;
 import javafx.scene.*;
 import javafx.scene.layout.*;
-import javafx.scene.paint.Color;
 import javafx.scene.control.*;
-import javafx.scene.text.Font;
-import javafx.scene.text.FontWeight;
 import javafx.geometry.*;
 import javafx.stage.*;
 import java.util.*;
@@ -72,12 +69,12 @@ public class RealEstateListings extends Application {
     // Buttons
     find.setOnAction(e -> {
       int minP, maxP, minA, maxA, minB, maxB;
-      minP = (minPrice.getText().isBlank())? 0 : Integer.parseInt(minPrice.getText());
-      maxP = (maxPrice.getText().isBlank())? Integer.MAX_VALUE : Integer.parseInt(maxPrice.getText());
-      minA = (minArea.getText().isBlank())? 0 : Integer.parseInt(minArea.getText());
-      maxA = (maxArea.getText().isBlank())? Integer.MAX_VALUE : Integer.parseInt(maxArea.getText());
-      minB = (minBeds.getText().isBlank())? 0 : Integer.parseInt(minBeds.getText());
-      maxB = (maxBeds.getText().isBlank())? Integer.MAX_VALUE : Integer.parseInt(maxBeds.getText());
+      minP = (minPrice.getText().isBlank()) ? 0 : Integer.parseInt(minPrice.getText());
+      maxP = (maxPrice.getText().isBlank()) ? Integer.MAX_VALUE : Integer.parseInt(maxPrice.getText());
+      minA = (minArea.getText().isBlank()) ? 0 : Integer.parseInt(minArea.getText());
+      maxA = (maxArea.getText().isBlank()) ? Integer.MAX_VALUE : Integer.parseInt(maxArea.getText());
+      minB = (minBeds.getText().isBlank()) ? 0 : Integer.parseInt(minBeds.getText());
+      maxB = (maxBeds.getText().isBlank()) ? Integer.MAX_VALUE : Integer.parseInt(maxBeds.getText());
 
       Criteria c = new Criteria(minP, maxP, minA, maxA, minB, maxB);
       list = availableHouses.getSatisfiedHouses(c);
