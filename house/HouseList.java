@@ -5,7 +5,7 @@ package house;
  * for rsearching of houses that satisfy criteria. 
  * 
  * @author Ly Ha Pham
- * @version 9-21-2026
+ * @version 10-11-2026
  */
 
 import java.util.ArrayList;
@@ -83,6 +83,14 @@ public class HouseList {
     return toString;
   }
 
+  // -------------------------------------------------------------------------------------------
+  /**
+   * The getSatisfiedHouses ArrayList method to return a list of houses that satisfy
+   * the criterion ‘c’
+   * 
+   * @param c Criteria object represents a specific criteria
+   * @return ArrayList<House>: a list of houses that satisfy the criterion ‘c’
+   */
   public ArrayList<House> getSatisfiedHouses(Criteria c) {
     ArrayList<House> satisfiedHouses = new ArrayList<>();
     for (int i = 0; i < houseList.size(); i++) {

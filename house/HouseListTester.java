@@ -4,7 +4,7 @@ package house;
  * HouseListTester class tests the Criteria and HouseList class.
  * 
  * @author Ly Ha Pham
- * @version 9-21-2026
+ * @version 11-10-2026
  */
 
 import java.util.Scanner;

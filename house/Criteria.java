@@ -4,7 +4,7 @@ package house;
  * Criteria class contains the criteria cpecified by the user to select houses.
  * 
  * @author Ly Ha Pham
- * @version 9-21-2026
+ * @version 11-10-2026
  */
 
 public class Criteria {

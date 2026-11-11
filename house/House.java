@@ -4,7 +4,7 @@ package house;
  * House class represents the details of a house for sale.
  * 
  * @author Ly Ha Pham
- * @version 9-21-2026
+ * @version 11-10-2026
  */
 
 public class House {
