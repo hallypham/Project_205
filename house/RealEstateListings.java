@@ -74,12 +74,12 @@ public class RealEstateListings extends Application {
     // Buttons
     find.setOnAction(e -> {
       int minP, maxP, minA, maxA, minB, maxB;
-      minP = (minPrice.getText().isBlank()) ? 0 : Integer.parseInt(minPrice.getText());
-      maxP = (maxPrice.getText().isBlank()) ? Integer.MAX_VALUE : Integer.parseInt(maxPrice.getText());
-      minA = (minArea.getText().isBlank()) ? 0 : Integer.parseInt(minArea.getText());
-      maxA = (maxArea.getText().isBlank()) ? Integer.MAX_VALUE : Integer.parseInt(maxArea.getText());
-      minB = (minBeds.getText().isBlank()) ? 0 : Integer.parseInt(minBeds.getText());
-      maxB = (maxBeds.getText().isBlank()) ? Integer.MAX_VALUE : Integer.parseInt(maxBeds.getText());
+      minP = parseTF(minPrice, 0);
+      maxP = parseTF(maxPrice, Integer.MAX_VALUE);
+      minA = parseTF(minArea, 0);
+      maxA = parseTF(maxArea, Integer.MAX_VALUE);
+      minB = parseTF(minBeds, 0);
+      maxB = parseTF(maxBeds, Integer.MAX_VALUE);
 
       Criteria c = new Criteria(minP, maxP, minA, maxA, minB, maxB);
       list = availableHouses.getSatisfiedHouses(c);
@@ -121,6 +121,21 @@ public class RealEstateListings extends Application {
     Scene scene = new Scene(vBox);
     stage.setScene(scene);
     stage.show();
+  }
+
+  public static int parseTF(TextField tf, int value) {
+    if (tf.getText().isBlank())
+      return value;
+    else {
+      String text = tf.getText().trim();
+      try {
+        return Integer.parseInt(text);
+      }
+      catch (NumberFormatException e) {
+        tf.setText(text + " - Invalid input!");
+        return value;
+      }
+    }
   }
 
   public HBox chosenHomeTF() {
