@@ -1,5 +1,12 @@
 package house;
 
+/**
+ * RealEstateListings class creates a GUI for users to search for houses based on their criteria.
+ * 
+ * @author Ly Ha Pham
+ * @version 11-10-2026
+ */
+
 import javafx.application.*;
 import javafx.scene.*;
 import javafx.scene.layout.*;
@@ -9,11 +16,20 @@ import javafx.stage.*;
 import java.util.*;
 
 public class RealEstateListings extends Application {
+  // -------------------------------------------------------------------------------------------
+  /* List attributes and their types */
   HouseList availableHouses = new HouseList("houses.txt");
-  ArrayList<House> list = new ArrayList<>();
+  ArrayList<House> list = new ArrayList<>();  // List to store houses that satisfy the criteria
   Button find = new Button("Find my dream house!");
   Button another = new Button("Not my dream - find me another!");
 
+  // -------------------------------------------------------------------------------------------
+  /**
+   * The start method initializes the main window of the application.
+   * 
+   * @param state Stage represents the main window of the application
+   * @return none
+   */
   @Override
   public void start(Stage stage) {
     // HBox
@@ -36,6 +52,14 @@ public class RealEstateListings extends Application {
     stage.show();
   }
 
+  // -------------------------------------------------------------------------------------------
+  /**
+   * The findingScene void method creates the scene for users to input their criteria and find 
+   * houses that satisfy the criteria.
+   * 
+   * @param state Stage represents the main window of the application
+   * @return none
+   */
   public void findingScene(Stage stage) {
     // VBox
     VBox vBox = new VBox(10);
@@ -101,7 +125,7 @@ public class RealEstateListings extends Application {
       gPane.add(chosenHomeTF(), 0, 6, 2, 1);
     });
 
-    HBox hBox = new HBox(10);
+    HBox hBox = new HBox(10); // HBox for buttons
     hBox.getChildren().addAll(find, another);
 
     Button reset = new Button("Reset");
@@ -123,11 +147,19 @@ public class RealEstateListings extends Application {
     stage.show();
   }
 
+  // -------------------------------------------------------------------------------------------
+  /**
+   * The parseTF int method parses the text from a TextField and returns an integer value. 
+   * 
+   * @param tf TextField represents the input field
+   * @param value int represents the default value
+   * @return int represents the parsed integer value or the default value
+   */
   public static int parseTF(TextField tf, int value) {
     if (tf.getText().isBlank())
       return value;
     else {
-      String text = tf.getText().trim();
+      String text = tf.getText().trim();  // Remove leading and trailing spaces
       try {
         return Integer.parseInt(text);
       }
@@ -138,6 +170,13 @@ public class RealEstateListings extends Application {
     }
   }
 
+  // -------------------------------------------------------------------------------------------
+  /**
+   * The chosenHomeTF method creates a HBox containing a TextField for displaying the chosen home.
+   * 
+   * @param none
+   * @return HBox represents the container for the chosen home TextField
+   */
   public HBox chosenHomeTF() {
     HBox hBox = new HBox(10);
     hBox.getChildren().addAll(new Label("Chosen Home"));
@@ -145,14 +184,21 @@ public class RealEstateListings extends Application {
     TextField chosen = new TextField();
     chosen.setText(chosingHouse());
     chosen.setEditable(false);
-    hBox.getChildren().addAll(chosen);
 
+    hBox.getChildren().addAll(chosen);
     hBox.setAlignment(Pos.CENTER);
     return hBox;
   }
 
+  // -------------------------------------------------------------------------------------------
+  /**
+   * The chosingHouse method randomly selects a house from the list of available houses.
+   * 
+   * @param none
+   * @return String represents the details of the selected house
+   */
   public String chosingHouse() {
-    // If there's nothing in the list:
+    // If there's nothing in the list
     if (list.size() == 0)
       return "No available houses!";
 
@@ -163,6 +209,8 @@ public class RealEstateListings extends Application {
     return selectedHouse;
   }
 
+  // -------------------------------------------------------------------------------------------
+  /** Main method */
   public static void main(String[] args) {
     launch(args);
   }
